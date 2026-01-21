@@ -1,0 +1,63 @@
+{
+  "sections": [
+    {
+      "title": "Utilities",
+      "style": "dark",
+      "items": [
+        {"icon": "assets/images/lpg_icon.png", "label": "LPG", "pageName": "LPG Gas Payment", "type": "LPG Gas"},
+        {"icon": "assets/images/piped_gas_icon.png", "label": "Piped Gas", "pageName": "Piped Gas Payment", "type": "Gas"},
+        {"icon": "assets/images/water_icon.png", "label": "Water", "pageName": "Water Payment", "type": "Water"},
+        {"icon": "assets/images/electricity_icon.png", "label": "Electricity", "pageName": "Electricity Bill Payment", "type": "Electricity"},
+        {"icon": "assets/images/broadband_icon.png", "label": "Broadband", "pageName": "Broadband Payment", "type": "Broadband"},
+        {"icon": "assets/images/education_icon.png", "label": "Education", "pageName": "Education Fees Payment", "type": "Education Fees"},
+        {"icon": "assets/images/landline_icon.png", "label": "Landline", "pageName": "Landline Payment", "type": "Landline Postpaid"},
+        {"icon": "assets/images/credit_card_icon.png", "label": "Credit card", "pageName": "Credit Card Payment", "type": "Credit Card"}
+      ]
+    },
+    {
+      "title": "Recharge",
+      "style": "blue",
+      "items": [
+        {"icon": "assets/images/postpaid_icon.png", "label": "Mobile Postpaid", "pageName": "Postpaid Recharge", "type": "Mobile Postpaid"},
+        {"icon": "assets/images/prepaid_icon.png", "label": "Mobile Prepaid", "route": "prepaidRecharge","type": "Mobile Prepaid"},
+        {"icon": "assets/images/dth_icon.png", "label": "DTH", "pageName": "DTH Recharge", "type": "DTH"},
+        {"icon": "assets/images/cable_tv_icon.png", "label": "Cable TV", "pageName": "Cable TV Recharge", "type": "Cable TV"}
+      ]
+    },
+    {
+      "title": "Housing & Society",
+      "style": "dark",
+      "items": [
+        {"icon": "assets/images/municipal_tax_icon.png", "label": "Municipal Tax", "pageName": "Municipal Tax Payment", "type": "Municipal Taxes"},
+        {"icon": "assets/images/rental_icon.png", "label": "Rental", "pageName": "Rental Payment", "type": "Rental"},
+        {"icon": "assets/images/club_association_icon.png", "label": "Club & Association", "pageName": "Club & Association Payment", "type": "Clubs and Associations"},
+        {"icon": "assets/images/housing_society.png", "label": "Housing Society", "pageName": "Housing Society Payment", "type": "Housing Society"}
+      ]
+    },
+    {
+      "title": "Insurance",
+      "style": "blue",
+      "items": [
+        {"icon": "assets/images/insurance_icon.png", "label": "Insurance", "pageName": "Insurance Payment", "type": "Insurance"},
+        {"icon": "assets/images/health_insurance_icon.png", "label": "Health Insurance", "pageName": "Health Insurance Payment", "type": "Health Insurance"},
+        {"icon": "assets/images/life_insurance_icon.png", "label": "Life Insurance", "pageName": "Life Insurance Payment", "type": "Life Insurance"}
+      ]
+    },
+    {
+      "title": "Others",
+      "style": "dark",
+      "items": [
+        {"icon": "assets/images/fastag_icon.png", "label": "Fastag", "pageName": "Fastag Payment", "type": "Fastag"},
+        {"icon": "assets/images/loan_repayment_icon.png", "label": "Loan Repayment", "pageName": "Loan Repayment", "type": "Loan Repayment"},
+        {"icon": "assets/images/hospital_pathology_icon.png", "label": "Hospital & Pathology", "pageName": "Hospital and Pathology Payment", "type": "Hospital and Pathology"},
+        {"icon": "assets/images/recurring_deposit_icon.png", "label": "Recurring Deposit", "pageName": "Recurring Deposit Payment", "type": "Recurring Deposit"},
+        {"icon": "assets/images/municipal_services_icon.png", "label": "Municipal Services", "pageName": "Municipal Services Payment", "type": "Municipal Services"},
+        {"icon": "assets/images/ncmc_recharge_icon.png", "label": "NCMC Recharge", "pageName": "NCMC Recharge", "type": "NCMC Recharge"},
+        {"icon": "assets/images/prepaid_meter_icon.png", "label": "Prepaid Meter", "pageName": "Prepaid Meter Payment", "type": "Prepaid Meter"},
+        {"icon": "assets/images/donation_icon.png", "label": "Donation", "pageName": "Donation", "type": "Donation"},
+        {"icon": "assets/images/national_pension_system_icon.png", "label": "National Pension System", "pageName": "National Pension System", "type": "National Pension System"},
+        {"icon": "assets/images/subscription_icon.png", "label": "Subscription", "pageName": "Subscription Payment", "type": "Subscription"}
+      ]
+    }
+  ]
+}

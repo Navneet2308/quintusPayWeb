@@ -1,0 +1,55 @@
+{
+  "title": "Recharge & Bills",
+  "services": [
+    {
+      "icon": "assets/images/prepaid_icon.png",
+      "label": "Mobile Prepaid",
+      "route": "prepaidRecharge",
+      "type": "Mobile Prepaid"
+    },
+    {
+      "icon": "assets/images/postpaid_icon.png",
+      "label": "Mobile Postpaid",
+      "pageName": "Mobile Postpaid Recharge",
+      "type": "Mobile Postpaid"
+    },
+    {
+      "icon": "assets/images/dth_icon.png",
+      "label": "DTH",
+      "pageName": "DTH Recharge",
+      "type": "DTH"
+    },
+    {
+      "icon": "assets/images/electricity_icon.png",
+      "label": "Electricity",
+      "pageName": "Electricity Payment",
+      "type": "Electricity"
+    },
+    {
+      "icon": "assets/images/fastag_icon.png",
+      "label": "Fastag",
+      "pageName": "Fastag Recharge",
+      "type": "Fastag"
+    },
+    {
+      "icon": "assets/images/cable_tv_icon.png",
+      "label": "Cable TV",
+      "pageName": "Cable TV Recharge",
+      "type": "Cable TV"
+    },
+    {
+      "icon": "assets/images/dth_icon.png",
+      "label": "DTH",
+      "pageName": "DTH Prepaid",
+      "type": "DTH Prepaid"
+    },
+    {"icon": "assets/images/credit_card_icon.png", "label": "Credit card", "pageName": "Credit Card Payment", "type": "Credit Card"},
+    {
+      "icon": "assets/images/more_icon.png",
+      "label": "More",
+      "route": "moreServices",
+      "type": "More"
+
+    }
+  ]
+}
